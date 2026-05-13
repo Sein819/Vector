@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: fd7aeb3a5ce66734f9028b6081dcc3f8
+  - enabled: 1
+    path: Assets/Scenes/Aether.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Grave.unity
+    guid: a57761c0c8783b049aa045b164f12940
+  - enabled: 1
+    path: Assets/Scenes/Sky.unity
+    guid: 0889869c08908ea42a8d0b827a06d396
+  - enabled: 1
+    path: Assets/Scenes/Mirror.unity
+    guid: 8aff2a2b2f374fe4fb23c0b6ce1ec308
+  - enabled: 1
+    path: Assets/Scenes/Gravity.unity
+    guid: b41e90d69dced7046ba1553bbfd8c959
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
